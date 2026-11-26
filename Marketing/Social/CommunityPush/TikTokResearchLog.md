@@ -1,6 +1,6 @@
 # BookQuotes TikTok Research And Learning Log
 
-Updated: 17 November 2026, 10:10 Europe/London
+Updated: 26 November 2026, 22:06 Europe/London
 
 ## Purpose
 
@@ -63,6 +63,45 @@ with a dated note rather than rewriting history.
 - Requires user approval:
 
 ## Entries
+
+### 2026-11-26, 22:06 Europe/London
+
+**Account and publishing**
+
+- No native TikTok Studio or Meta UI connector is available in this run. The read-only Meta
+  identity and Facebook posts calls and TikTok posts call fail on DNS. Current account/post status,
+  comments, messages, searches and analytics are unverified. No social mutation or reply was made.
+- The last native evidence for controlled TikTok ID `7667570006032387350` remains 17 November:
+  absent from the visible inventory with no attributable analytics. The present state cannot be
+  refreshed; no new checkpoint is recorded.
+
+**External signals**
+
+| Signal | Source/link | Evidence | BookQuotes relevance | Shelf life | Proposed response |
+| --- | --- | --- | --- | --- | --- |
+| Official GB Creative Center Trends | [TikTok Creative Center, GB](https://ads.tiktok.com/creative/creativeCenter/trends?deviceType=pc&locale=en&region=GB); [official Trends guidance](https://ads.tiktok.com/resources/help/article/how-to-use-trends?lang=en-GB) | Direct page exposes navigation and login only. TikTok says login is required to see a hashtag's trendline, related videos, audience insights and regional popularity. | No authoritative live UK trend evidence could be captured. | Current access state | Do not infer a trend from the landing page. |
+| UK BookTok top-video snapshot | [GetTKTrends UK BookTok page](https://gettktrends.com/tiktok-trends/uk/booktok) | Third-party page claims 20 UK top videos, refreshed 14 hours before access; only eight cards were visible. Snippets cover book-club prompts, reader-taste/series opinions, a recommendation request, adaptation fandom and unrelated promotional posts. It reports broad `#booktok`, `#bookrecs`, `#reading` tags; account-size distribution and full video context were not available. Treat counts and timing claims as unverified third-party selection, not representative audience evidence. | Weak directional signal: specific reading decisions and book-club utility recur among visible captions, aligning with existing BQ-05; no new style. | Very short | Preserve as a research lead only. No caption, creator identity, audio, artwork or distinctive execution is reused. |
+| Fast-growing BookTok examples | [Trendstalkr BookTok sample](https://trendstalkr.com/viral-posts/booktok) | Third-party global page updated 20 November, summarizing 135 videos but exposing three detailed examples: a reader's longing to reread, a precise romance pacing preference and a contrarian fantasy-identity opener. The source is a selected viral/business sample and not a UK representative cohort. | Candidate grammar is a clear reader point of view before a title; the observation is compatible with existing reader-debate work but not causal evidence. | Short; snapshot dated 20 Nov | Do not copy the wording or distinctive execution; no style or confidence change. |
+| Official UK BookTok list | [TikTok Newsroom, September UK list, published 26 October](https://newsroom.tiktok.com/tiktok-reveals-septembers-booktok-bestsellers-uk?lang=en-GB) | Search surfaced no newer October/November UK monthly list. The September list combines retail data and TikTok engagement and remains a dated title-interest snapshot, not format evidence. | EV-010/EV-011 remain qualified, research-stage support only. | Dated | No evidence-ledger update or TK-012 promotion. |
+
+**Creator-pattern observations and audience language**
+
+- This is not the required 15-20-post sample across varied account sizes. Eight UK cards had
+  partial captions, but account sizes and full videos were unavailable; several direct TikTok links
+  failed to load. The global third-party summary added three post descriptions only. Do not claim
+  representative sampling or infer audio/format winners.
+- Native comments, searches, audience language and messages were inaccessible. Do not invent
+  reader hooks. Elements explicitly excluded: creator language, identities, audio, artwork and
+  distinctive execution.
+
+**Evidence, performance and queue**
+
+- No new evidence-ledger row, rights clearance or style entry. No 24-hour, 72-hour or seven-day
+  result, per-1,000 measure, confidence change or brief promotion. The last documented preparation
+  queue remains below three viable items: `cr-03`/`cr-04` need illustrated cuts; TK-012 is not
+  rendered/scored and still lacks phone-size and native 30-day duplicate checks.
+- Repeat research and validated asset/account checks when accessible. Modify none; pause all
+  TikTok mutations pending the original publication/analytics gate.
 
 ### 2026-11-17, 10:10 Europe/London
 

@@ -1,6 +1,26 @@
 # BookQuotes TikTok Operating Runbook
 
-Updated: 17 November 2026, 10:10 Europe/London
+Updated: 26 November 2026, 22:06 Europe/London
+
+### Delayed seven-day review and API audit: 26 November 2026, 22:06 Europe/London
+
+- The read-only TikTok posts call fails on DNS, and no native Studio UI connector is available in
+  this run. Do not infer current account, queue, community or analytics state from the 17 November
+  snapshot.
+- Controlled ID `7667570006032387350` has not met the required once-only-publication plus
+  attributable-analytics gate on the last available native evidence. The current post inventory
+  and public page could not be fetched; no 24-hour, 72-hour or seven-day checkpoint is valid. Keep
+  all upload, schedule, edit, delete and publish holds.
+- Delayed seven-day review for 16-22 November: no attributable post analytics or account-level
+  window is available. Do not substitute the stale 17 November account-level summary. No
+  per-1,000 metric, result label or confidence change is warranted.
+- The last documented preparation queue remains below three viable items (`cr-03`/`cr-04` need
+  usable illustrated cuts; TK-012 lacks a rendered asset, final score, phone-size review and native
+  30-day duplicate check). This run did not revalidate the assets; keep them blocked and do not
+  invent queue volume. Retain the 60/20/15/5 publishing mix and no second slot.
+- Official Creative Center Trends returns navigation/login only. Limited third-party snapshots are
+  recorded in `TikTokResearchLog.md`; they are not enough to justify a new style, rights-ledger
+  entry, brief promotion or cadence change.
 
 ### Native account and controlled-post audit: 17 November 2026, 10:10 Europe/London
 

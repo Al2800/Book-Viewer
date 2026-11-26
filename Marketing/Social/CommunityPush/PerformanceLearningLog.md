@@ -1,6 +1,6 @@
 # BookQuotes Social Performance Learning Log
 
-Updated: 17 November 2026, 10:10 Europe/London
+Updated: 26 November 2026, 22:06 Europe/London
 
 ## Purpose
 
@@ -63,6 +63,40 @@ Each run should append:
 Use `Not available` rather than zero when a platform does not expose a metric.
 
 ## Entries
+
+### Delayed Monday seven-day review — 16-22 November 2026; performed 26 November, 22:06 Europe/London
+
+**Facebook**
+
+- Current native Planner, Content Library, published posts, insights and Inbox could not be read:
+  the read-only Meta CLI identity/posts calls fail on DNS and no native UI connector is available.
+  The last verified queue was zero on 17 November, not a current observation; at this late review
+  the queue remains unverified and the under-three-days warning is not cleared. The 11 November
+  post's 1 view/1 viewer and available zero interaction fields are not evidence for this review
+  week. Reach, link clicks and watch time remain unavailable in the last confirmed row.
+- The local policy still disables writes and sets the routine Facebook budget to zero. No
+  replacement, schedule, retry or publish occurred. A queue gap is not evidence of audience
+  rejection or a verified technical failure.
+
+**TikTok**
+
+- The read-only account/posts request fails on DNS and no native Studio surface is available. The
+  last 17 November account-level totals are stale and not attributable to controlled ID
+  `7667570006032387350`; there is no valid checkpoint or per-1,000 comparison for 16-22 November.
+- The last documented preparation queue was below three viable items. Representation and
+  production burden cannot be cleared: `cr-03`/`cr-04` need illustrated cuts and TK-012 remains
+  unrendered/unscored with native duplicate and phone-size checks pending. Do not count them as
+  ready.
+
+**Learning and decisions**
+
+- Repeat read-only reconciliation and evidence/quality work. Modify only after account, source,
+  rights, asset and preflight checks become available. Pause Facebook writes under the local policy
+  and all TikTok mutations under the unresolved controlled-post gate. No hypothesis confidence,
+  style or result-label change. Keep the preparation proposal at 70/20/10 and publishing mix at
+  60/20/15/5.
+- Current comments/messages are unverified, not absent; no reply was sent and no sensitive item is
+  known from this run.
 
 ### Daily audit — 17 November 2026, 10:10 Europe/London
 

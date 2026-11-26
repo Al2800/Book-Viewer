@@ -1,9 +1,28 @@
 # BookQuotes Community Push: Publishing Status
 
-Updated: 17 November 2026, 10:10 Europe/London
+Updated: 26 November 2026, 22:06 Europe/London
 
 ## Current operating loop
 
+- **26 November, 22:06; delayed Monday review and live API check:** the read-only Meta CLI identity
+  call and Facebook posts call both fail on DNS; the TikTok posts call also fails on DNS. No native
+  Meta or TikTok UI connector is available in this run. Current published/scheduled rows, analytics
+  and inboxes are therefore unknown, not zero. The last confirmed Facebook queue was zero on 17
+  November; its present length is unverified and there is still no evidence of at least three days
+  of coverage. The last verified Facebook item was `122122305279415831`, Published once on 11
+  November at 12:30; do not claim today's post state or metrics from that stale read. The local
+  policy still has `writes_enabled=false`, blocks `social_publish` and sets the Facebook routine
+  write budget to zero. No platform write, retry, reply, reconnect or credential change was made.
+- **Delayed seven-day reviews, 16-22 November:** Facebook has no native post-level data for this
+  period; use neither the 11 November metrics nor the 17 November queue snapshot as current-week
+  performance. TikTok has no attributable target-post data, and the 17 November account summary is
+  stale and account-level only. No per-1,000 comparison or confidence update is valid. The last
+  documented TikTok preparation queue was below three viable items; this was not revalidated today.
+- **Community and research:** current comments/messages could not be inspected through native
+  surfaces or read-only APIs; no reply was sent. Official Creative Center Trends still exposes a
+  login surface. A third-party UK trend page showed only eight of its claimed twenty top-video
+  cards, without account-size coverage; TikTok post links were inaccessible. No creator-style or
+  evidence-ledger change is warranted. See today's research entry for source limits.
 - **17 November, 10:10; live account audit:** Meta Business Suite is logged in as the active
   `BookQuotes` Facebook Page (`1246405755221229`). Planner for 15-21 November has no scheduled
   items; Content Library Scheduled says “No scheduled posts”. The Published view's 18 October-17

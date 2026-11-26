@@ -1,6 +1,22 @@
 # BookQuotes Automated Social Publishing Runbook
 
-Updated: 17 November 2026, 10:10 Europe/London
+Updated: 26 November 2026, 22:06 Europe/London
+
+## Current Operational Note — 26 November 2026, 22:06 Europe/London
+
+Delayed seven-day review for 16-22 November: read-only Meta CLI identity and Facebook post reads
+fail on DNS, as does the TikTok posts read. No native platform UI connector is available in this
+run. Current Facebook Planner/Library, published items, metrics and Inbox are unknown. The last
+confirmed queue was zero on 17 November, and current coverage is not verified; keep the under-three-
+days warning active. The local policy remains `writes_enabled=false`, blocks `social_publish` and
+sets the routine Facebook write budget to zero. Do not schedule a replacement, retry or publish.
+
+The last verified Facebook item remains the 11 November 12:30 post recorded below; no new live time
+or metrics can be inferred. TikTok controlled ID `7667570006032387350` remains unresolved from the
+last native evidence; this run has no post inventory or attributable analytics. Do not upload,
+schedule, edit, delete or publish a TikTok post. The last documented TikTok preparation queue is
+below three viable items; do not promote unrendered/unscored work. Official Creative Center shows a
+login surface; limited third-party post summaries do not justify a style or cadence change.
 
 ## Current Operational Note — 17 November 2026, 10:10 Europe/London
 
