@@ -1,6 +1,25 @@
 # BookQuotes TikTok Operating Runbook
 
-Updated: 26 November 2026, 22:06 Europe/London
+Updated: 27 November 2026, 09:03 Europe/London
+
+### Daily access and research audit: 27 November 2026, 09:03 Europe/London
+
+- Read-only Meta identity/Facebook posts and TikTok posts CLI calls fail on DNS. No native Meta
+  Business Suite or TikTok Studio connector is available. The only TikTok browser tab is a Zernio
+  OAuth login route with publishing, comment and message scopes; it was not advanced and no
+  credentials or permissions were entered. Account, post, analytics and community state are
+  unknown, not zero.
+- Controlled ID `7667570006032387350` still has no confirmed once-only publication plus
+  attributable-analytics pair from the latest native evidence. Do not upload, schedule, edit, delete
+  or publish another TikTok post.
+- The last documented preparation queue remains below three viable items: `cr-03`/`cr-04` need
+  usable illustrated cuts; TK-012 is unrendered/unscored and still needs phone-size and native
+  30-day duplicate checks. Do not promote them to ready or manufacture queue count.
+- Official UK Creative Center search results surfaced unrelated gaming/news-entertainment tags;
+  direct Trends access exposes navigation/login. TikTok's official help says detailed trends,
+  related videos and regional insights require login. No varied-size 15-20 creator sample was
+  accessible. Broad TikTok Next 2026 search/community guidance does not justify a style or cadence
+  change. Keep the 60/20/15/5 editorial mix, single-slot rule and all existing holds.
 
 ### Delayed seven-day review and API audit: 26 November 2026, 22:06 Europe/London
 

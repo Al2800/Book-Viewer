@@ -1,6 +1,6 @@
 # BookQuotes Social Performance Learning Log
 
-Updated: 26 November 2026, 22:06 Europe/London
+Updated: 27 November 2026, 09:03 Europe/London
 
 ## Purpose
 
@@ -63,6 +63,32 @@ Each run should append:
 Use `Not available` rather than zero when a platform does not expose a metric.
 
 ## Entries
+
+### Daily audit — 27 November 2026, 09:03 Europe/London
+
+**Facebook**
+
+- The read-only Meta identity/posts requests fail on DNS. There is no native Meta Business Suite
+  connector in this run, so Planner, Content Library, the previous item's current status, metrics
+  and Inbox are unknown. Last confirmed queue: zero on 17 November; the under-three-days warning
+  remains unresolved. The local policy still disables writes and gives the routine Facebook budget
+  zero. No replacement, retry, schedule, publish or reply occurred.
+
+**TikTok**
+
+- The read-only TikTok posts request fails on DNS. The only browser surface is a Zernio OAuth login
+  route and was not advanced. Controlled ID `7667570006032387350` remains unresolved from the last
+  native evidence; no attributable checkpoint or per-1,000 measure is valid. Preparation remains
+  below three viable items; blocked assets and TK-012 are not ready.
+
+**Research, learning and decisions**
+
+- Official UK Creative Center search results are broad gaming/news-entertainment tags, not a
+  BookTok signal; direct Trends details require login. No representative 15-20-post sample,
+  comments, searches or audience wording was accessible. TikTok Next 2026 offers broad
+  search/community context only. No hypothesis confidence, style, result label or portfolio mix
+  change. Pause all platform writes and TikTok mutations under the current policy and unresolved
+  validation gate; no account/credential reconnection was attempted.
 
 ### Delayed Monday seven-day review — 16-22 November 2026; performed 26 November, 22:06 Europe/London
 

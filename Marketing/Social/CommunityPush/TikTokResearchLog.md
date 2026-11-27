@@ -1,6 +1,6 @@
 # BookQuotes TikTok Research And Learning Log
 
-Updated: 26 November 2026, 22:06 Europe/London
+Updated: 27 November 2026, 09:03 Europe/London
 
 ## Purpose
 
@@ -63,6 +63,42 @@ with a dated note rather than rewriting history.
 - Requires user approval:
 
 ## Entries
+
+### 2026-11-27, 09:03 Europe/London
+
+**Account and publishing**
+
+- Read-only Meta identity/Facebook posts and TikTok posts CLI calls fail on DNS. No native Meta
+  Business Suite or TikTok Studio connector is available. The only TikTok-related browser tab is a
+  Zernio OAuth login route with publishing, comments and messages scopes; it was not advanced. No
+  credentials or permissions were entered. Account, post, analytics and Inbox state is unverified.
+- The last available native evidence does not establish controlled ID `7667570006032387350` as
+  published once with attributable analytics. No upload, schedule, edit, delete, credential change
+  or reply was made.
+
+**External signals**
+
+| Signal | Source/link | Evidence | BookQuotes relevance | Shelf life | Proposed response |
+| --- | --- | --- | --- | --- | --- |
+| UK Creative Center search snapshot | [TikTok Creative Center, GB](https://ads.tiktok.com/creative/creativeCenter/trends?deviceType=pc&locale=en&region=GB) | Search result presents UK trending tags including `#husshusshuss` (News & Entertainment), `#huss` (Games/News & Entertainment) and `#lucia` (Games). These are not reading signals. The direct page exposes navigation/login and does not provide trendlines or related-video context. | No BookQuotes action. Treat search indexing as a limited snapshot, not native analytics or a trend recommendation. | Very short | Reject as irrelevant; do not borrow tags, audio, wording or execution. |
+| Official Trends access guidance | [TikTok Help: How to use Trends](https://ads.tiktok.com/resources/help/article/how-to-use-trends?lang=en-GB) | Updated July 2026. TikTok says users must log in to filter by industry/time and inspect trendlines, related videos, audience insights and regional popularity. | Confirms why current account-level UK validation is incomplete. | Stable workflow guidance | Recheck within authenticated native Creative Center when safely available; do not authorize the pending OAuth flow for this audit. |
+| Broad 2026 search/community forecast | [TikTok Next 2026, UK](https://ads.tiktok.com/business/en-GB/next) | TikTok describes search-led curiosity journeys, comment participation and interest-based discovery. This is broad forecast/marketing guidance, not a sampled BookTok cohort or BookQuotes result. | Consistent with existing exact-reader-question and substantive-comment approaches; it does not establish a new BQ style or performance winner. | Forecast context | No style, cadence or confidence change; use only as background. |
+
+**Creator-pattern observations and audience language**
+
+- No direct individual TikTok posts were accessible for the requested 15-20 varied-size sample.
+  TikTok video pages are robot-blocked and Creative Center's detailed UK view is login-gated.
+  Comments, messages, searches and reader language are unverified; no audience wording is inferred.
+- No catalogue addition. Exclude creator identity, copy, artwork, sound and distinctive execution.
+
+**Evidence, performance and queue**
+
+- No Evidence Ledger or rights changes. No valid 24-hour, 72-hour or seven-day checkpoint, no
+  per-1,000 result, and no rolling-median comparison for controlled ID `7667570006032387350`.
+- The last documented preparation queue remains below three viable items: `cr-03`/`cr-04` need
+  usable illustrated cuts; TK-012 is not rendered/scored and still needs phone-size and native
+  30-day duplicate checks. Repeat asset/evidence validation when accessible; do not promote blocked
+  items or fabricate queue entries.
 
 ### 2026-11-26, 22:06 Europe/London
 

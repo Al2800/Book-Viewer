@@ -1,6 +1,35 @@
 # BookQuotes Automated Social Publishing Runbook
 
-Updated: 26 November 2026, 22:06 Europe/London
+Updated: 27 November 2026, 09:03 Europe/London
+
+## Current Operational Note — 27 November 2026, 09:03 Europe/London
+
+Read-only Meta identity/Facebook posts and TikTok posts CLI requests fail on DNS. No native
+Meta Business Suite or TikTok Studio connector is available. The only TikTok-related browser tab
+is a Zernio OAuth login route requesting publishing, comment and message scopes; it was not
+advanced and no credentials or permissions were entered. Facebook Planner/Library, post status,
+metrics, Inbox, TikTok inventory, analytics and community state are unknown, not zero.
+
+The local policy remains `writes_enabled=false`, blocks `social_publish`, requires explicit
+approval and assigns Facebook routine publishing a zero write budget. No replacement, schedule,
+retry, publish, reconnect, credential change or reply was attempted. The last confirmed Facebook
+queue was zero on 17 November, so the under-three-days warning remains unresolved; this is not a
+verified publishing failure. The last verified live post remains `122122305279415831` from 11
+November at 12:30 Europe/London; no current metrics can be inferred.
+
+TikTok controlled ID `7667570006032387350` still lacks confirmed once-only publication plus
+attributable analytics on the last available native evidence. Keep every TikTok mutation hold.
+The preparation queue remains below three viable items: `cr-03`/`cr-04` need usable illustrated
+cuts, and TK-012 remains unrendered/unscored with phone-size and native 30-day duplicate checks
+pending. Do not count blocked work as ready.
+
+The official UK Creative Center search result shows gaming/news-entertainment hashtags rather than
+a relevant reading signal; its direct Trends page exposes navigation/login. Official trend guidance
+requires login for trendlines, related videos, audience insights and regional popularity. No
+representative 15-20-post creator sample was accessible. TikTok Next 2026's search/community
+observations are broad forecast context, not current BookTok performance evidence. No style,
+evidence-ledger or confidence change is warranted. Current comments/messages remain unverified;
+no reply was sent.
 
 ## Current Operational Note — 26 November 2026, 22:06 Europe/London
 

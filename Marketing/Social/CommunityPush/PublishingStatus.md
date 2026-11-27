@@ -1,9 +1,26 @@
 # BookQuotes Community Push: Publishing Status
 
-Updated: 26 November 2026, 22:06 Europe/London
+Updated: 27 November 2026, 09:03 Europe/London
 
 ## Current operating loop
 
+- **27 November, 09:03; read-only access check:** Meta identity/Facebook posts and TikTok posts CLI
+  calls fail on DNS. No native Meta Business Suite or TikTok Studio connector is available. The
+  only TikTok browser tab is a Zernio OAuth login page requesting publishing, comment and message
+  scopes; it was not advanced. Current Planner, Content Library, published items, metrics and
+  Inbox, and TikTok posts/analytics/community, are unverified rather than zero. The local policy
+  still has `writes_enabled=false`, blocks `social_publish`, requires explicit approval and gives
+  Facebook routine publishing a zero write budget. No platform mutation, reconnect or reply was
+  made.
+- The last confirmed Facebook queue was zero on 17 November and the latest verified live item was
+  `122122305279415831` on 11 November at 12:30. Current queue length is unknown; retain the
+  under-three-days warning and do not call this a verified publishing failure. TikTok controlled ID
+  `7667570006032387350` still has no confirmed once-only-publication plus attributable-analytics
+  pair; the prep queue is below three viable items (`cr-03`/`cr-04` illustrated cuts blocked,
+  TK-012 unrendered/unscored and uncleared for phone-size/duplicate checks). Keep all TikTok holds.
+- Official UK Creative Center search results are unrelated to reading, detailed Trends remains
+  login-gated, and no varied-size 15-20-post sample was accessible. Current comments/messages are
+  unverified; no reply was sent. No style, evidence-ledger, result-label or confidence change.
 - **26 November, 22:06; delayed Monday review and live API check:** the read-only Meta CLI identity
   call and Facebook posts call both fail on DNS; the TikTok posts call also fails on DNS. No native
   Meta or TikTok UI connector is available in this run. Current published/scheduled rows, analytics
