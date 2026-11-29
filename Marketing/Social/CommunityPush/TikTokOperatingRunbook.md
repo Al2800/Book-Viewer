@@ -1,6 +1,23 @@
 # BookQuotes TikTok Operating Runbook
 
-Updated: 27 November 2026, 09:03 Europe/London
+Updated: 28 November 2026, 09:02 Europe/London
+
+### Daily access and research audit: 28 November 2026, 09:02 Europe/London
+
+- Read-only Meta identity/Facebook posts and TikTok posts calls fail on DNS. The current browser
+  inventory has no Meta Business Suite, TikTok Studio or TikTok OAuth tab; no native platform UI
+  connector is available. Account, post, analytics and community state are unknown, not zero.
+- Controlled ID `7667570006032387350` still has no confirmed once-only publication plus attributable
+  analytics from the last available native evidence. Do not upload, schedule, edit, delete or
+  publish another TikTok post.
+- The last documented preparation queue remains below three viable items: `cr-03`/`cr-04` need
+  usable illustrated cuts; TK-012 is unrendered/unscored and still needs phone-size and native
+  30-day duplicate checks. Keep them blocked; do not inflate the queue.
+- Official GB Creative Center search results show unrelated gaming/news-entertainment hashtags;
+  direct Trends detail requires login. The 20 November TikTok discovery report covers broad youth
+  interests and searches, not BookTok creative performance. No varied-size 15-20-post sample was
+  accessible, and no BQ style, evidence or confidence change is justified. Preserve the
+  60/20/15/5 editorial mix, single-slot rule and all existing holds.
 
 ### Daily access and research audit: 27 November 2026, 09:03 Europe/London
 

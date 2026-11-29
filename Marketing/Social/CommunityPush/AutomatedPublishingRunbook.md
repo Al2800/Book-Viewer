@@ -1,6 +1,30 @@
 # BookQuotes Automated Social Publishing Runbook
 
-Updated: 27 November 2026, 09:03 Europe/London
+Updated: 28 November 2026, 09:02 Europe/London
+
+## Current Operational Note — 28 November 2026, 09:02 Europe/London
+
+Read-only Meta identity/Facebook posts and TikTok posts CLI requests fail on DNS. The current
+browser inventory has no Meta Business Suite, TikTok Studio or TikTok OAuth tab; no native
+platform connector is available. Facebook Planner/Library, post status, metrics and Inbox, plus
+TikTok inventory, analytics and community state, are unknown, not zero.
+
+The local policy still has `writes_enabled=false`, blocks `social_publish`, requires explicit
+approval and assigns Facebook routine publishing a zero write budget. No platform content, retry,
+schedule, reply, reconnect or credential change was made. The last confirmed Facebook queue was
+zero on 17 November; the current queue is unverified and the under-three-days warning remains
+active. The last verified live item remains `122122305279415831` from 11 November at 12:30; no
+current metrics can be inferred.
+
+TikTok controlled ID `7667570006032387350` still has no confirmed once-only publication plus
+attributable analytics on the last available native evidence. Keep all TikTok mutation holds. The
+preparation queue remains below three viable items: `cr-03`/`cr-04` need usable illustrated cuts,
+and TK-012 remains unrendered/unscored with phone-size and native 30-day duplicate checks pending.
+The current UK Creative Center search snapshot is led by gaming/news-entertainment tags; detailed
+Trends remain login-gated. No representative 15-20-post creator sample or BookQuotes audience
+language was accessible. The 20 November official discovery report is broad youth-search context,
+not current BookTok format or account evidence. No style, evidence-ledger or confidence change is
+warranted.
 
 ## Current Operational Note — 27 November 2026, 09:03 Europe/London
 

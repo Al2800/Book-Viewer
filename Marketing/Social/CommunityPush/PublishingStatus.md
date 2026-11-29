@@ -1,9 +1,26 @@
 # BookQuotes Community Push: Publishing Status
 
-Updated: 27 November 2026, 09:03 Europe/London
+Updated: 28 November 2026, 09:02 Europe/London
 
 ## Current operating loop
 
+- **28 November, 09:02; read-only access check:** Meta identity/Facebook posts and TikTok posts
+  calls fail on DNS. Current browser inventory contains no Meta Business Suite, TikTok Studio or
+  TikTok OAuth tab, and no native platform connector is available. Planner, Content Library,
+  published items, metrics, Inbox and TikTok account/analytics/community are unverified, not zero.
+  Local policy remains `writes_enabled=false`, blocks `social_publish`, requires explicit approval
+  and gives Facebook routine publishing a zero write budget. No content mutation, retry, schedule,
+  reply, reconnect or credential change occurred.
+- Last confirmed Facebook queue: zero on 17 November; current length is unknown, so the
+  under-three-days warning remains. Last verified live post: `122122305279415831` on 11 November at
+  12:30. TikTok controlled ID `7667570006032387350` still lacks the publication-once plus
+  attributable-analytics pair. Prep queue remains below three viable items (`cr-03`/`cr-04` need
+  illustrated cuts; TK-012 is unrendered/unscored and uncleared for phone-size/duplicate checks).
+- Official UK Creative Center search results are unrelated gaming/news-entertainment tags and
+  detailed Trends remain login-gated. No representative 15-20-post sample or audience language was
+  accessible. The November 20 official Discovery report is broad context only. No comments or
+  messages could be inspected; no reply was sent. No style, ledger, result-label or confidence
+  change.
 - **27 November, 09:03; read-only access check:** Meta identity/Facebook posts and TikTok posts CLI
   calls fail on DNS. No native Meta Business Suite or TikTok Studio connector is available. The
   only TikTok browser tab is a Zernio OAuth login page requesting publishing, comment and message

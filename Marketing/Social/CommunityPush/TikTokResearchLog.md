@@ -1,6 +1,6 @@
 # BookQuotes TikTok Research And Learning Log
 
-Updated: 27 November 2026, 09:03 Europe/London
+Updated: 28 November 2026, 09:02 Europe/London
 
 ## Purpose
 
@@ -63,6 +63,43 @@ with a dated note rather than rewriting history.
 - Requires user approval:
 
 ## Entries
+
+### 2026-11-28, 09:02 Europe/London
+
+**Account and publishing**
+
+- Read-only Meta identity/Facebook posts and TikTok posts calls fail on DNS. Current browser
+  inventory has no Meta Business Suite, TikTok Studio or TikTok OAuth tab, and no native platform
+  connector is available. Account, post, analytics, comments, messages and search terms are
+  unverified. No credentials or permissions were entered; no platform mutation or reply was made.
+- The last available native evidence does not establish controlled ID `7667570006032387350` as
+  published once with attributable analytics.
+
+**External signals**
+
+| Signal | Source/link | Evidence | BookQuotes relevance | Shelf life | Proposed response |
+| --- | --- | --- | --- | --- | --- |
+| UK Creative Center search snapshot | [TikTok Creative Center, GB](https://ads.tiktok.com/creative/creativeCenter/trends?region=GB) | Search result shows `#jasonduval` (Games), `#huss` (Games/News & Entertainment) and `#mandy` (News & Entertainment/Games), with visible counts; direct page exposes navigation/login only. These are not reading signals. | No BQ action; search result is not trendline, related-video or audience evidence. | Very short | Reject as irrelevant; do not borrow tags, audio, wording or execution. |
+| Official Trends access guidance | [TikTok Help: How to Use Trends](https://ads.tiktok.com/resources/help/article/how-to-use-trends?lang=en-GB) | Updated July 2026. TikTok says detailed hashtag trendline, related videos, audience insights and regional popularity are available after logging in and filtering. | Confirms current research limitation. | Stable workflow guidance | Recheck with safe authenticated access; do not use this run to authorize OAuth. |
+| Youth discovery and search report | [TikTok Newsroom, Discovery on TikTok 2026 UK](https://newsroom.tiktok.com/discovery-on-tiktok-what-young-people-explored-in-2026-uk?lang=en-GB) | Published 20 November. Uses UK youth survey and in-app data through August 2026; reports broad youth discovery/search interests, including UK padel-search growth and global FilmTok/CraftTok growth. It does not present current BookTok creator-format performance. | Background support for interest-led discovery only; not direct audience or performance evidence for BookQuotes. | Dated context | No new style, brief, cadence or confidence change. |
+| UK BookTok list currency | [TikTok Newsroom, September UK Bestsellers](https://newsroom.tiktok.com/tiktok-reveals-septembers-booktok-bestsellers-uk?lang=en-GB) | Latest UK monthly list surfaced in this search was published 26 October for September; it combines retail data and TikTok engagement and is a dated title-interest signal. | Not current November format evidence. | Dated | Keep EV-010/EV-011 qualifications; no new title or evidence-ledger entry. |
+
+**Creator-pattern observations and audience language**
+
+- No direct individual TikTok posts were accessible for the requested 15-20 varied-size sample.
+  TikTok video pages are robot-blocked and Creative Center detail is login-gated. Comments,
+  messages, searches and reader wording are unverified; do not infer audience language.
+- No style-catalogue addition. Exclude creator identity, copy, artwork, sound and distinctive
+  execution.
+
+**Evidence, performance and queue**
+
+- No Evidence Ledger or rights changes. No valid 24-hour, 72-hour or seven-day checkpoint, no
+  per-1,000 result and no rolling-median comparison for controlled ID
+  `7667570006032387350`.
+- The documented preparation queue remains below three viable items: `cr-03`/`cr-04` need usable
+  illustrated cuts; TK-012 is unrendered/unscored and still needs phone-size and native 30-day
+  duplicate checks. Do not promote blocked items or manufacture queue entries.
 
 ### 2026-11-27, 09:03 Europe/London
 

@@ -1,6 +1,6 @@
 # BookQuotes TikTok Experiment Register
 
-Updated: 27 November 2026, 09:03 Europe/London
+Updated: 28 November 2026, 09:02 Europe/London
 
 ## Method
 
@@ -39,6 +39,18 @@ Result labels:
 | TK-010 | A search-led native-photo post with an exact reader question will create more attributable discovery than a caption-led animated Reel. | Discovery | BQ-01 / BQ-07 | Opening phrased as a search question | Search views or profile visits/1,000 | Saves/1,000 views | Low prior | Pending | Run DR-01 and DR-03 after Account check is clear. |
 | TK-011 | Genuine owner participation in relevant BookTok conversations will produce more profile discovery than publishing alone. | Community | BQ-05 | Relevant, substantive participation | Profile visits/1,000 | Follows/1,000 views | Low prior | Pending | Run a five-day owner-led participation period; do not automate engagement. |
 | TK-012 | For a chart-visible thriller, a spoiler-free reader-fit opening with one verified premise detail and one caveat will earn more saves than a rank-led opening. | Recommendation | BQ-07 | Reader-fit question vs rank-led opening; hold title, premise, caveat and treatment constant | Saves/1,000 views | Meaningful comments/1,000 views | Low prior | Pending | Draft only: EV-010/EV-011 verified. Finish the asset, run the 30-day duplicate check and score at least 75 before it can enter production or scheduling. |
+
+### Daily access audit — 28 November 2026, 09:02 Europe/London
+
+No experiment checkpoint is added. The read-only TikTok posts call fails on DNS and no Studio or
+OAuth tab is present in the current browser inventory. Controlled ID `7667570006032387350` has no
+confirmed attributable result from the last native evidence. No 24-hour, 72-hour or seven-day
+checkpoint, per-1,000 measure, rolling comparison, result label or confidence change is valid.
+Official UK Creative Center search results are unrelated to reading and detailed Trends requires
+login. TikTok's 20 November youth-discovery report is not BookTok performance evidence; no varied-
+size creator sample was accessible. Preparation remains below three viable items (`cr-03`/`cr-04`
+need illustrated cuts; TK-012 remains unrendered/unscored and needs phone-size and native duplicate
+checks). No item was promoted.
 
 ### Daily access audit — 27 November 2026, 09:03 Europe/London
 
