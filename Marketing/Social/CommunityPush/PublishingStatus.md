@@ -1,9 +1,28 @@
 # BookQuotes Community Push: Publishing Status
 
-Updated: 28 November 2026, 09:02 Europe/London
+Updated: 30 November 2026, 09:07 Europe/London
 
 ## Current operating loop
 
+- **30 November, 09:07; live access and Monday review:** Meta identity verifies BookQuotes Page
+  `1246405755221229`; the latest returned published row is `122122305279415831` from 11 November
+  12:30. No published rows were returned for 23–29 November. A separate read-only GET to
+  `scheduled_posts` returned an empty list, confirming a zero queue and the under-three-days
+  warning. Planner/Content Library UI, post insights and Inbox remain unavailable. Local policy
+  still has `writes_enabled=false`, blocks `social_publish`, requires explicit approval and sets
+  the routine Facebook write budget to zero. No replacement, retry, schedule, publish, reconnect
+  or reply occurred.
+- TikTok `@bookquotes.app` is active and analytics access is reported, but sync time is null and the
+  newest returned post is 12 September. Controlled ID `7667570006032387350` is absent from returned
+  analytics, so its publication-once plus attributable-analytics gate remains unmet. Token expiry
+  is 16:04:52 UTC on 30 November; reconnection remains policy-blocked. Preparation is below three
+  viable items (`cr-03`/`cr-04` need illustrated cuts; TK-012 is unrendered/unscored and uncleared
+  for phone-size/native duplicate checks). No TikTok mutation or reply occurred.
+- No native Planner/Studio/Inbox surfaces are connected and the adapters expose no message text.
+  UK Creative Center detail is login-gated; its indexed snapshot is unrelated to reading. No
+  representative creator sample or current audience language was accessible. The Monday review
+  has no valid current-week post metrics; no confidence, style, ledger or result-label change.
+  Proposed preparation portfolio stays 70/20/10; publishing mix remains 60/20/15/5.
 - **28 November, 09:02; read-only access check:** Meta identity/Facebook posts and TikTok posts
   calls fail on DNS. Current browser inventory contains no Meta Business Suite, TikTok Studio or
   TikTok OAuth tab, and no native platform connector is available. Planner, Content Library,

@@ -1,6 +1,36 @@
 # BookQuotes Automated Social Publishing Runbook
 
-Updated: 28 November 2026, 09:02 Europe/London
+Updated: 30 November 2026, 09:07 Europe/London
+
+## Current Operational Note — 30 November 2026, 09:07 Europe/London
+
+Read-only Meta identity verification succeeded for the BookQuotes Page (`1246405755221229`). The
+Page posts feed's newest returned published item is `122122305279415831`, dated 11 November at
+12:30 Europe/London; the returned feed has no rows for 23–29 November. This CLI reads the Page's
+published `/posts` edge, not `scheduled_posts`, insights, Planner or Content Library. A separate
+read-only Graph GET to `scheduled_posts` returned an empty list, confirming a zero Facebook queue
+and the under-three-days warning. Planner/Content Library UI and current post metrics remain
+unavailable. The Inbox is not available through the read-only adapter. No retry, replacement,
+schedule, publish or reply was made.
+
+The current local policy still sets `writes_enabled=false`, blocks `social_publish`, requires
+explicit approval and assigns Facebook routine publishing a zero write budget. API credentials and
+granted Graph permissions do not override that policy. No platform write, reconnect or credential
+change was attempted.
+
+TikTok's read-only account/API response is active for `@bookquotes.app` with analytics access, but
+the analytics sync timestamp is null and the newest returned post is dated 12 September. Controlled
+ID `7667570006032387350` is absent from the returned post analytics; once-only publication plus
+attributable analytics remains unconfirmed. The account token reports expiry at 16:04:52 UTC today;
+reconnection is not authorized by the local `account_connection` hold. The preparation queue remains
+below three viable items: `cr-03`/`cr-04` need illustrated cuts and TK-012 is unrendered/unscored,
+with phone-size and native 30-day duplicate checks pending. No TikTok mutation or reply was made.
+
+The UK Creative Center direct page exposes login/navigation. A search-indexed official snapshot
+surfaces gaming and entertainment tags, not reading signals; detailed trend lines, related videos
+and audience/regional insights require login. No representative 15–20 creator sample, comments,
+messages or audience search language was accessible. No style, evidence-ledger or confidence
+change is warranted.
 
 ## Current Operational Note — 28 November 2026, 09:02 Europe/London
 

@@ -1,6 +1,38 @@
 # BookQuotes TikTok Operating Runbook
 
-Updated: 28 November 2026, 09:02 Europe/London
+Updated: 30 November 2026, 09:07 Europe/London
+
+### Daily access and Monday research audit: 30 November 2026, 09:07 Europe/London
+
+- Read-only Meta identity verifies the BookQuotes Page. The posts adapter reads published `/posts`
+  only; a separate GET to the Page's `scheduled_posts` edge returned an empty list. Facebook queue
+  is zero, below three days. The latest returned published post is 11 November at 12:30, with no
+  row in the 23–29 November review window. Planner/Content Library UI, insights and Inbox remain
+  unavailable. The external runtime policy has `writes_enabled=false`, blocks `social_publish`, and
+  sets the routine Facebook write budget to zero. No content write or reply was made.
+- TikTok account `@bookquotes.app` is active and analytics access is reported, but the analytics
+  sync time is null; the latest returned post is 12 September. Controlled ID
+  `7667570006032387350` is absent from the available post analytics, so its once-only-publication
+  plus attributable-analytics gate remains unmet. Do not upload, schedule, edit, delete or publish.
+  The token expires at 16:04:52 UTC today; `account_connection` is policy-blocked, so do not
+  reconnect.
+- No native Meta/TikTok publishing or inbox UI is available in the browser inventory. The adapters
+  do not expose comment/message text. Current community state is unknown; no reply was sent.
+- The documented preparation queue is below three viable items: `cr-03`/`cr-04` still need usable
+  illustrated cuts, while TK-012 remains unrendered/unscored and needs phone-size and native
+  30-day duplicate checks. Do not promote them or manufacture items.
+- The official UK Creative Center direct page shows a login/navigation surface. Its indexed search
+  snapshot shows unrelated game/entertainment tags; TikTok's official help requires login to inspect
+  trendlines, related videos and regional/audience insights. Searches surfaced the September UK
+  BookTok bestseller list (published 26 October), a dated retail-plus-engagement snapshot, not
+  November creator-format evidence. No varied-size 15–20-post sample was accessible. No style,
+  evidence or confidence update is justified.
+- Monday review, 23–29 November: no current Facebook metrics or attributable TikTok checkpoints are
+  available; do not treat missing/stale analytics as zero. Keep 60/20/15/5 as the publishing mix;
+  next preparation portfolio proposal remains 70% reader-fit recommendations, 20% reader
+  identity/culture/practices, 10% reader-first product proof. Repeat verified reader-first work,
+  modify only after valid assets and evidence clear, and pause channel mutations and second-slot
+  testing. No format verdict is warranted.
 
 ### Daily access and research audit: 28 November 2026, 09:02 Europe/London
 

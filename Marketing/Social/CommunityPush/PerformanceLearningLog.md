@@ -1,6 +1,6 @@
 # BookQuotes Social Performance Learning Log
 
-Updated: 28 November 2026, 09:02 Europe/London
+Updated: 30 November 2026, 09:07 Europe/London
 
 ## Purpose
 
@@ -63,6 +63,49 @@ Each run should append:
 Use `Not available` rather than zero when a platform does not expose a metric.
 
 ## Entries
+
+### Monday seven-day review — 23–29 November 2026; performed 30 November, 09:07 Europe/London
+
+**Facebook**
+
+- The bound BookQuotes Page identity is verified. The read-only Page `/posts` feed returns no
+  published items in the review window; its newest returned row is `122122305279415831` from 11
+  November at 12:30. A separate read-only GET to `scheduled_posts` returned an empty list, confirming
+  the current queue is zero and below the three-day threshold. Meta Planner/Content Library UI and
+  post insights are unavailable, so planned-item preflight and performance cannot be reconciled.
+  Reach, non-follower reach, views, comments, shares, saves, profile visits, link clicks, follows,
+  watch time and App Store signals for this week are Not available, not zero.
+- The local runtime policy continues to block `social_publish`, set `writes_enabled=false` and give
+  routine Facebook publishing a zero write budget. No replacement, retry, schedule or publication
+  occurred. The queue gap is operational, not evidence of audience rejection or a verified
+  technical failure.
+
+**TikTok**
+
+- `@bookquotes.app` is active and analytics access is reported. The analytics sync timestamp is
+  null; the newest returned analytics item is 12 September. No post for 23–29 November or
+  attributable checkpoint for controlled ID `7667570006032387350` is present in the response. The
+  stale/incomplete feed cannot establish a true zero or a valid 24-hour, 72-hour or seven-day
+  result. No per-1,000-view or rolling-median comparison is valid.
+- The controlled-post activation gate remains unmet. The token expires at 16:04:52 UTC today, but
+  account reconnection is blocked by local policy. Do not upload, schedule, edit, delete, reconnect
+  or publish.
+
+**Learning and decisions**
+
+- Repeat: reader-first, evidence-led recommendations after a valid source/asset review. Modify:
+  complete the platform read path for scheduled items and insights before interpreting cadence or
+  outcomes. Pause: Facebook content mutation under the zero write budget; TikTok mutations,
+  second-slot testing and format verdicts while the controlled-post gate and analytics sync remain
+  unresolved.
+- The proposed next preparation portfolio remains 70% reader-fit recommendations, 20% reader
+  identity/culture/practices, and 10% reader-first product proof; the publishing mix remains
+  60/20/15/5. Representation cannot be audited from a creator sample this run. Production burden
+  remains material: `cr-03`/`cr-04` need usable illustrated cuts and TK-012 still needs rendering,
+  scoring, phone-size review and a native 30-day duplicate check. Do not count these as viable.
+- No confidence, result-label, style-catalogue or evidence-ledger change is supported. Comments,
+  messages and audience language remain unavailable; no replies were sent and no sensitive item is
+  known from this check.
 
 ### Daily audit — 28 November 2026, 09:02 Europe/London
 

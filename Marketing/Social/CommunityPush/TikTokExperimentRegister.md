@@ -1,6 +1,6 @@
 # BookQuotes TikTok Experiment Register
 
-Updated: 28 November 2026, 09:02 Europe/London
+Updated: 30 November 2026, 09:07 Europe/London
 
 ## Method
 
@@ -39,6 +39,15 @@ Result labels:
 | TK-010 | A search-led native-photo post with an exact reader question will create more attributable discovery than a caption-led animated Reel. | Discovery | BQ-01 / BQ-07 | Opening phrased as a search question | Search views or profile visits/1,000 | Saves/1,000 views | Low prior | Pending | Run DR-01 and DR-03 after Account check is clear. |
 | TK-011 | Genuine owner participation in relevant BookTok conversations will produce more profile discovery than publishing alone. | Community | BQ-05 | Relevant, substantive participation | Profile visits/1,000 | Follows/1,000 views | Low prior | Pending | Run a five-day owner-led participation period; do not automate engagement. |
 | TK-012 | For a chart-visible thriller, a spoiler-free reader-fit opening with one verified premise detail and one caveat will earn more saves than a rank-led opening. | Recommendation | BQ-07 | Reader-fit question vs rank-led opening; hold title, premise, caveat and treatment constant | Saves/1,000 views | Meaningful comments/1,000 views | Low prior | Pending | Draft only: EV-010/EV-011 verified. Finish the asset, run the 30-day duplicate check and score at least 75 before it can enter production or scheduling. |
+
+### Monday review and daily access audit — 30 November 2026, 09:07 Europe/London
+
+No experiment checkpoint is added. The active TikTok account reports analytics access, but its
+last-sync timestamp is null and the newest returned post is dated 12 September. Controlled ID
+`7667570006032387350` is not in available analytics; no result for 23–29 November can be attributed.
+Do not record unavailable views as zero, calculate per-1,000 values, compare a rolling median,
+change result labels or raise confidence. Preparation remains below three viable items; retain the
+existing holds. The account token expires at 16:04:52 UTC today, but local policy blocks reconnect.
 
 ### Daily access audit — 28 November 2026, 09:02 Europe/London
 

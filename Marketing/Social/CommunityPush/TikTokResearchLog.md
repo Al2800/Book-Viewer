@@ -1,6 +1,6 @@
 # BookQuotes TikTok Research And Learning Log
 
-Updated: 28 November 2026, 09:02 Europe/London
+Updated: 30 November 2026, 09:07 Europe/London
 
 ## Purpose
 
@@ -63,6 +63,46 @@ with a dated note rather than rewriting history.
 - Requires user approval:
 
 ## Entries
+
+### 2026-11-30, 09:07 Europe/London
+
+**Account and publishing**
+
+- Read-only API reports active `@bookquotes.app` and analytics access, but `analytics_last_synced_at`
+  is null. The newest returned published item is 12 September; the controlled ID
+  `7667570006032387350` is absent from returned analytics. No post in 23–29 November or current
+  attributable checkpoint is available. Do not infer zero activity or activate routine publishing.
+- Token expiry is reported as `2026-11-30T16:04:52.329Z`; local policy blocks `account_connection`,
+  so no reconnect was attempted. Current comments/messages are unavailable through the adapter and
+  no native Studio/Inbox page is connected.
+
+**External signals**
+
+| Signal | Source/link | Evidence | BookQuotes relevance | Shelf life | Proposed response |
+| --- | --- | --- | --- | --- | --- |
+| UK Creative Center indexed snapshot | [TikTok Creative Center, GB](https://ads.tiktok.com/creative/creativeCenter/trends?deviceType=pc&locale=en&region=GB) | Search-index result accessed 30 Nov lists `#marvelrivals` (Games; 121.9K posts/28.6M views), `#nickeh30` (Games; 4.8K/48.1M) and `#donnie` (News & Entertainment; 2.8K/9M). Direct page open shows only navigation/login, so counts are an indexed snapshot, not verified live trend analytics. | No relevant reading signal. | Very short / not live-verified | Reject; do not borrow tag, sound, wording or execution. |
+| Official Trends access guidance | [TikTok Help: How to use Trends](https://ads.tiktok.com/resources/help/article/how-to-use-trends?redirected=2) | Updated July 2026. TikTok says to log in, filter by industry/timeframe, then open analytics for trendline, related videos, audience insights and regional popularity. | Explains why detailed UK trend validation is unavailable without login. | Stable workflow guidance | Do not enter or authorize OAuth under the local account-connection hold. |
+| UK BookTok list currency | [TikTok Newsroom, September UK Bestsellers](https://newsroom.tiktok.com/tiktok-reveals-septembers-booktok-bestsellers-uk?lang=en-GB) | Published 26 Oct for September; source says ranking combines retail data with TikTok engagement. Search surfaced no newer UK monthly list. This is a dated title-interest snapshot, not a current creator-format signal. | Keep EV-010/EV-011 limitations; no title or style change. | Dated | Do not present as live November trend or use its artwork. |
+| UK BookTok Awards event | [TikTok Newsroom, UK Awards 2026](https://newsroom.tiktok.com/tiktok-awards-uk-2026?lang=en-GB) | Official page says BookTok Creator of the Year LIVE is scheduled for 1 Dec; its voting closed 18 Nov. | Relevant community calendar, but no creator-format evidence. | One day | No contest, voting or nominee-led post; do not imitate nominees. |
+
+**Creator-pattern observations and audience language**
+
+- The official Creative Center detail page requires login. Search for current UK BookTok, reading,
+  biography/history, annotation and reading-habit creators was blocked for `tiktok.com/@` by
+  robots.txt. No representative varied-size 15–20-post sample was accessible.
+- Comments, messages, Creator Search Insights and BookQuotes audience language are unavailable;
+  do not invent reader phrasing. No style-catalogue addition.
+- Explicitly exclude creators' scripts, artwork, identity, sounds and distinctive execution.
+
+**Evidence, performance and queue**
+
+- No Evidence Ledger or rights changes. No valid 24-hour, 72-hour or seven-day checkpoint, per-
+  1,000 metric or rolling comparison for the controlled ID; analytics sync timestamp is null.
+- The documented prep queue remains below three viable items: `cr-03`/`cr-04` require illustrated
+  cuts; TK-012 is unrendered/unscored and needs phone-size and native 30-day duplicate checks. Keep
+  blocked and do not add weak items to fill the queue.
+- Monday decisions: keep the 60/20/15/5 publishing mix and 70/20/10 preparation proposal; no
+  confidence, result-label or production-brief promotion. No platform mutation, reconnect or reply.
 
 ### 2026-11-28, 09:02 Europe/London
 
