@@ -1,9 +1,28 @@
 # BookQuotes Community Push: Publishing Status
 
-Updated: 30 November 2026, 09:07 Europe/London
+Updated: 1 December 2026, 08:59 Europe/London
 
 ## Current operating loop
 
+- **1 December, 08:59; live access check:** Meta identity confirms BookQuotes Page
+  `1246405755221229`. The latest returned published row remains `122122305279415831` from 11
+  November at 12:30; no published row was returned for 24 November–1 December. Read-only
+  `scheduled_posts` is empty, so the Facebook queue is zero and below three days. Planner/Content
+  Library and current post metrics are unavailable. The comments request failed with OAuth error
+  10 because `pages_read_user_content` / Page Public Content Access is missing; comments/messages
+  are unknown, not absent. Local policy has `writes_enabled=false`, blocks `social_publish`, requires
+  explicit approval and sets the routine Facebook budget to zero. No replacement, retry, schedule,
+  publish, reconnect or reply occurred.
+- TikTok `@bookquotes.app` is active and analytics access is reported, but sync time is null and
+  the newest returned post is 12 September. Controlled ID `7667570006032387350` is absent from
+  returned analytics; its once-only-publication plus attributable-result gate remains unmet. The
+  token expires at 17:26:55.959 UTC today; local policy blocks account reconnection. Preparation is
+  below three viable items (`cr-03`/`cr-04` need illustrated cuts; TK-012 is unrendered/unscored and
+  still needs phone-size and native 30-day duplicate checks). No TikTok mutation or reply occurred.
+- Official UK Creative Center detail remains login-gated. TikTok's 30 November BookTok prompt is
+  seasonal context only; no representative 15–20 creator sample or current audience language was
+  accessible. No performance checkpoint, style/ledger update or confidence change is justified.
+  Facebook queue warning and TikTok preparation warning remain active.
 - **30 November, 09:07; live access and Monday review:** Meta identity verifies BookQuotes Page
   `1246405755221229`; the latest returned published row is `122122305279415831` from 11 November
   12:30. No published rows were returned for 23–29 November. A separate read-only GET to

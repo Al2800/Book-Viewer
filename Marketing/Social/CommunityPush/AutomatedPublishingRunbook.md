@@ -1,6 +1,38 @@
 # BookQuotes Automated Social Publishing Runbook
 
-Updated: 30 November 2026, 09:07 Europe/London
+Updated: 1 December 2026, 08:59 Europe/London
+
+## Current Operational Note — 1 December 2026, 08:59 Europe/London
+
+Read-only Meta identity verifies the BookQuotes Page (`1246405755221229`). The published `/posts`
+feed has no returned rows for 24 November–1 December; the newest returned row remains
+`122122305279415831` from 11 November at 12:30 Europe/London. A read-only GET to
+`scheduled_posts` returned an empty list: the Facebook queue is zero and below the three-day
+warning. Planner/Content Library and current post insights remain unavailable. The local policy
+still sets `writes_enabled=false`, blocks `social_publish`, requires explicit approval and assigns
+Facebook routine publishing a zero write budget. No replacement, retry, schedule, publish, reply,
+reconnect or credential change was attempted.
+
+A read-only request for recent Page comments failed with Meta OAuth error 10: the token lacks
+`pages_read_user_content` or Page Public Content Access. Therefore comments/messages are
+unavailable, not confirmed absent, and no reply was sent.
+
+TikTok `@bookquotes.app` is active and analytics access is reported, but `analytics_last_synced_at`
+is null and the latest returned post is 12 September. Controlled ID `7667570006032387350` is not
+present in the returned analytics, so once-only publication plus attributable analytics remains
+unconfirmed. The token expiry is reported as `2026-12-01T17:26:55.959Z`; the local
+`account_connection` hold prevents reconnection. No TikTok mutation or reply was attempted.
+Preparation remains below three viable items: `cr-03`/`cr-04` need illustrated cuts and TK-012 is
+unrendered/unscored with phone-size and native 30-day duplicate checks pending.
+
+The [UK Creative Center Trends page](https://ads.tiktok.com/creative/creativeCenter/trends?deviceType=pc&locale=en&region=GB)
+shows login/navigation, and indexed tags surfaced unrelated gaming/entertainment topics. TikTok's
+[official Trends help](https://ads.tiktok.com/resources/help/article/how-to-use-trends?lang=en-GB)
+requires login for trendlines, related videos and regional/audience insights. The
+[30 November BookTok prompt](https://newsroom.tiktok.com/tiktok-launches-new-booktok-prompt-ahead-of-national-year-of-reading-finale?lang=en-GB)
+is recorded as a seasonal editorial cue only, not performance evidence. No representative
+15–20-post creator sample or current audience language was accessible. No style, ledger,
+confidence or result-label change is warranted.
 
 ## Current Operational Note — 30 November 2026, 09:07 Europe/London
 

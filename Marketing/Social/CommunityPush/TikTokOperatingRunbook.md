@@ -1,6 +1,32 @@
 # BookQuotes TikTok Operating Runbook
 
-Updated: 30 November 2026, 09:07 Europe/London
+Updated: 1 December 2026, 08:59 Europe/London
+
+### Daily access and research audit: 1 December 2026, 08:59 Europe/London
+
+- Read-only Meta identity and Facebook post reads succeeded. The active Page is BookQuotes
+  (`1246405755221229`); the newest returned post is `122122305279415831` from 11 November at
+  12:30, with no returned published rows for 24 November–1 December. The separate `scheduled_posts`
+  read returned an empty list, confirming zero scheduled Facebook items and the under-three-days
+  alert. Current insights and Planner/Content Library remain unavailable. Local policy has
+  `writes_enabled=false`, blocks `social_publish`, requires explicit approval and gives routine
+  Facebook publishing a zero write budget. No Page action was taken.
+- A bounded read-only Facebook comments request failed with Meta OAuth error 10 because
+  `pages_read_user_content` or Page Public Content Access is unavailable. Comment and message
+  content is therefore unknown, not none. No reply was sent.
+- TikTok `@bookquotes.app` is active and analytics access is reported, but its last-sync timestamp
+  is null and the newest returned post is 12 September. Controlled ID `7667570006032387350` is
+  absent from returned analytics; do not infer publication-once or an attributable result. The
+  token expires at `2026-12-01T17:26:55.959Z`; local policy blocks `account_connection`, so do not
+  reconnect. No upload, schedule, edit, delete or publish action was made.
+- No native Planner, Content Library, TikTok Studio or Inbox surface is available. The preparation
+  queue remains below three viable items: `cr-03`/`cr-04` need illustrated cuts; TK-012 remains
+  unrendered/unscored and needs phone-size and native 30-day duplicate checks. Do not promote these
+  or manufacture queue volume.
+- Official UK Creative Center detail is login-gated; indexed tags surfaced unrelated gaming and
+  entertainment topics. The official 30 November BookTok prompt is a seasonal calendar cue only,
+  not evidence of creator performance or a format trend. No varied-size 15–20-post sample or
+  audience-language evidence was accessible. No style, ledger, confidence or result-label change.
 
 ### Daily access and Monday research audit: 30 November 2026, 09:07 Europe/London
 

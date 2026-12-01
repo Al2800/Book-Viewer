@@ -1,6 +1,6 @@
 # BookQuotes Social Performance Learning Log
 
-Updated: 30 November 2026, 09:07 Europe/London
+Updated: 1 December 2026, 08:59 Europe/London
 
 ## Purpose
 
@@ -63,6 +63,42 @@ Each run should append:
 Use `Not available` rather than zero when a platform does not expose a metric.
 
 ## Entries
+
+### Daily audit — 1 December 2026, 08:59 Europe/London
+
+**Facebook**
+
+- The bound BookQuotes Page is verified. The latest returned published post remains
+  `122122305279415831` from 11 November at 12:30; no returned published rows cover 24 November–1
+  December. The read-only `scheduled_posts` response is empty, confirming a zero queue and the
+  under-three-days alert. Planner/Content Library and post insights are unavailable; reach,
+  non-follower reach, views, comments, shares, saves, profile visits, link clicks, follows, Reel
+  watch time/completion and App Store signals are Not available, not zero.
+- A read-only comments request was denied with Meta OAuth error 10 (missing
+  `pages_read_user_content` / Page Public Content Access). Comments and messages remain unknown;
+  no reply was sent. Local policy blocks social publication and gives Facebook routine publishing
+  a zero write budget. No replacement, retry, schedule or publish occurred.
+
+**TikTok**
+
+- `@bookquotes.app` is active and analytics access is reported, but the last-sync time is null and
+  the newest returned post is 12 September. Controlled ID `7667570006032387350` is absent from
+  returned analytics, so once-only publication and attribution remain unconfirmed. No current
+  24-hour, 72-hour or seven-day checkpoint or per-1,000 comparison is valid; unavailable data is
+  not zero. The token expiry is 17:26:55.959 UTC today; account reconnection is policy-blocked.
+- Preparation remains below three viable items (`cr-03`/`cr-04` need illustrated cuts; TK-012 is
+  unrendered/unscored and needs phone-size and native 30-day duplicate checks). No item was counted
+  ready or promoted.
+
+**Research, learning and decisions**
+
+- Official UK Creative Center detail is login-gated; indexed topics were unrelated to reading.
+  TikTok's 30 November BookTok prompt is seasonal editorial context, not performance evidence.
+  No representative 15–20-post creator sample or current audience language was available. No
+  hypothesis confidence, style, result label or editorial mix change is warranted. Keep the
+  60/20/15/5 publishing mix and proposed 70/20/10 preparation portfolio; pause mutations under
+  policy/validation holds. No sensitive community item is known because comment/message content
+  could not be accessed.
 
 ### Monday seven-day review — 23–29 November 2026; performed 30 November, 09:07 Europe/London
 

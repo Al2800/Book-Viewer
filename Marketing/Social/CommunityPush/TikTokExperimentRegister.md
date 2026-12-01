@@ -1,6 +1,6 @@
 # BookQuotes TikTok Experiment Register
 
-Updated: 30 November 2026, 09:07 Europe/London
+Updated: 1 December 2026, 08:59 Europe/London
 
 ## Method
 
@@ -39,6 +39,17 @@ Result labels:
 | TK-010 | A search-led native-photo post with an exact reader question will create more attributable discovery than a caption-led animated Reel. | Discovery | BQ-01 / BQ-07 | Opening phrased as a search question | Search views or profile visits/1,000 | Saves/1,000 views | Low prior | Pending | Run DR-01 and DR-03 after Account check is clear. |
 | TK-011 | Genuine owner participation in relevant BookTok conversations will produce more profile discovery than publishing alone. | Community | BQ-05 | Relevant, substantive participation | Profile visits/1,000 | Follows/1,000 views | Low prior | Pending | Run a five-day owner-led participation period; do not automate engagement. |
 | TK-012 | For a chart-visible thriller, a spoiler-free reader-fit opening with one verified premise detail and one caveat will earn more saves than a rank-led opening. | Recommendation | BQ-07 | Reader-fit question vs rank-led opening; hold title, premise, caveat and treatment constant | Saves/1,000 views | Meaningful comments/1,000 views | Low prior | Pending | Draft only: EV-010/EV-011 verified. Finish the asset, run the 30-day duplicate check and score at least 75 before it can enter production or scheduling. |
+
+### Daily access audit — 1 December 2026, 08:59 Europe/London
+
+No experiment checkpoint is added. TikTok `@bookquotes.app` is active and analytics access is
+reported, but the sync timestamp is null; the latest returned post is dated 12 September, and
+controlled ID `7667570006032387350` is absent. No 24-hour, 72-hour or seven-day result can be
+attributed; do not record unavailable metrics as zero, calculate per-1,000 values, compare a
+rolling median, change a result label or raise confidence. The token expires at
+`2026-12-01T17:26:55.959Z`, but local policy blocks reconnect. Preparation remains below three
+viable items (`cr-03`/`cr-04` need illustrated cuts; TK-012 remains unrendered/unscored and needs
+phone-size plus native 30-day duplicate checks). No item was promoted.
 
 ### Monday review and daily access audit — 30 November 2026, 09:07 Europe/London
 

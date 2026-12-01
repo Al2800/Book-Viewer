@@ -1,6 +1,6 @@
 # BookQuotes TikTok Research And Learning Log
 
-Updated: 30 November 2026, 09:07 Europe/London
+Updated: 1 December 2026, 08:59 Europe/London
 
 ## Purpose
 
@@ -63,6 +63,49 @@ with a dated note rather than rewriting history.
 - Requires user approval:
 
 ## Entries
+
+### 2026-12-01, 08:59 Europe/London
+
+**Account and publishing**
+
+- TikTok `@bookquotes.app` is active and analytics access is reported. The latest analytics sync
+  time is null; newest returned post is 12 September. Controlled ID `7667570006032387350` is not
+  present, so the publication-once plus attributable-analytics gate remains unmet. Token expiry is
+  reported as `2026-12-01T17:26:55.959Z`; the local `account_connection` hold prevents reconnect.
+- No upload, schedule, edit, delete, publish or account reconnection occurred. Preparation remains
+  below three viable items: `cr-03`/`cr-04` need illustrated cuts; TK-012 is unrendered/unscored and
+  still needs phone-size and native 30-day duplicate checks.
+
+**External signals**
+
+| Signal | Source/link | Evidence | BookQuotes relevance | Shelf life | Proposed response |
+| --- | --- | --- | --- | --- | --- |
+| UK Creative Center Trends | [Official UK Trends page](https://ads.tiktok.com/creative/creativeCenter/trends?deviceType=pc&locale=en&region=GB) and [official Trends help](https://ads.tiktok.com/resources/help/article/how-to-use-trends?lang=en-GB) | Direct page exposes login/navigation; indexed results surface unrelated gaming and entertainment tags. Official help says trendlines, related videos and regional/audience insights require login. | No reading/BookTok signal can be substantiated from accessible results. | Current access limitation | Do not infer a trend or adopt a format. |
+| New BookTok prompt and seasonal reading gifts | [TikTok Newsroom, 30 November](https://newsroom.tiktok.com/tiktok-launches-new-booktok-prompt-ahead-of-national-year-of-reading-finale?lang=en-GB) | Official newsroom page announces a screen-time reading reminder and seasonal gifts-of-reading prompt; related shoppable/giveaway activity is promotional. | Calendar context only, not creator-format or performance evidence. Commercial/giveaway activity is excluded. | Short seasonal window | No promotion, giveaway, shoppable CTA or copied execution. Revisit only for an original, reader-useful, rights-clear organic idea after all policy and quality gates allow. |
+| TikTok Awards UK | [Official newsroom, 5 November](https://newsroom.tiktok.com/tiktok-awards-uk-2026?lang=en-GB) | Event coverage notes the 1 December broadcast; voting closed 18 November. | Not evidence of BookQuotes audience demand or a reusable format. | Event-day | No voting, nominee or competition-led content. |
+
+**Creator-pattern observations**
+
+- No varied-size sample of approximately 15–20 relevant creator posts was accessible; direct creator pages were blocked. No transferable pattern is claimed and no style-catalogue change is warranted.
+- Exclude copied wording/artwork/identity, unlicensed covers or extracts, giveaway mechanics, shoppable promotion and manufactured urgency.
+
+**Audience language**
+
+- Facebook comment retrieval is permission-blocked (`pages_read_user_content` / Page Public Content Access); no native TikTok Studio or comment-text surface is available. Current comments, searches and audience wording are unknown, not empty. No reply was sent.
+
+**Evidence and rights**
+
+- No title/author/edition claim was introduced; no evidence-ledger entry was needed. No asset or rights review was completed, so no brief advanced.
+- The official seasonal prompt is only a calendar cue; it is insufficient to advance a content brief or fill the viable queue.
+
+**Performance**
+
+- 24-hour, 72-hour and seven-day checkpoints: Not available. Controlled post absent from returned analytics; no per-1,000 metrics, rolling comparison, result-label update or confidence change.
+
+**Learning and queue**
+
+- Repeat: keep research source dates and boundaries explicit. Modify: retry creator-sample research only when accessible. Pause: platform mutations, giveaway/shoppable content and cadence/style conclusions.
+- Approved/in-production viable items: fewer than three; keep `cr-03`/`cr-04` and TK-012 blocked. No weak seasonal content was manufactured.
 
 ### 2026-11-30, 09:07 Europe/London
 
