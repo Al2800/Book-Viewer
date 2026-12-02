@@ -1,6 +1,35 @@
 # BookQuotes TikTok Operating Runbook
 
-Updated: 1 December 2026, 08:59 Europe/London
+Updated: 2 December 2026, 09:00 Europe/London
+
+### Daily access and research audit: 2 December 2026, 09:00 Europe/London
+
+- Meta read-only identity confirms the active BookQuotes Page (`1246405755221229`); the latest
+  returned post is `122122305279415831`, Published once 11 November at 12:30. Its public URL is
+  recorded in `GrowthEvidence.json`; current post metrics and Planner/Content Library remain
+  unavailable. `scheduled_posts` returns zero rows, below the three-day threshold. Local policy
+  blocks `social_publish`, has `writes_enabled=false` and a routine Facebook budget of zero.
+  Candidate `bq14-06` is an original 1080×1920 card with legible text and no visible watermark or
+  third-party material; it remains an unscheduled draft because native preflight surfaces and the
+  account write policy block scheduling.
+- The Facebook comments read failed with OAuth error 10 because `pages_read_user_content` / Page
+  Public Content Access is not granted. No Meta or TikTok Inbox surface is present in the current
+  browser inventory. TikTok API exposes historical comment counts but not comment text; current
+  comments, messages and audience wording remain unknown. No reply was sent.
+- TikTok `@bookquotes.app` is active; analytics access is reported, last-sync time is null, the
+  newest returned post is 12 September, and controlled ID `7667570006032387350` is absent. The API
+  also returns failed post `6aa4f018662ee2d345bceb39` from 12 September; failure cause is
+  unavailable. Do not retry or treat it as a technical diagnosis. Token expiry is
+  `2026-12-02T17:44:08.353Z`; local policy blocks `account_connection`. Do not upload, schedule,
+  edit, delete, reconnect or publish.
+- Preparation is below three viable items: `cr-03`/`cr-04` need illustrated cuts, `cr-05`–`cr-07`
+  are already published, and TK-012 remains unrendered/unscored and needs phone-size and native
+  30-day duplicate checks. Do not promote or manufacture items.
+- Official UK Creative Center details remain login-gated. Reviewed 18 recent public post summaries
+  (six each across approximately 4.9K, 12.4K and 253K-follower accounts) via third-party profile
+  pages; this is qualitative, selection-biased metadata/caption evidence, not a representative or
+  native performance sample. Reader-need framing already fits BQ-01; no new format or confidence
+  update is warranted. Seasonal shoppable/giveaway activity is excluded.
 
 ### Daily access and research audit: 1 December 2026, 08:59 Europe/London
 

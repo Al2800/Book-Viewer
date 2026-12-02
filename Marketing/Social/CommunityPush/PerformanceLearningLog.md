@@ -1,6 +1,6 @@
 # BookQuotes Social Performance Learning Log
 
-Updated: 1 December 2026, 08:59 Europe/London
+Updated: 2 December 2026, 09:00 Europe/London
 
 ## Purpose
 
@@ -63,6 +63,49 @@ Each run should append:
 Use `Not available` rather than zero when a platform does not expose a metric.
 
 ## Entries
+
+### Daily audit — 2 December 2026, 09:00 Europe/London
+
+**Facebook**
+
+- The bound BookQuotes Page is verified; latest returned post `122122305279415831` is Published
+  once at 12:30 on 11 November. A read-only `scheduled_posts` read confirms zero scheduled rows,
+  below the three-day warning. No current post-level insights or native Planner/Content Library
+  data are available. Views, reach, viewers, interactions, comments, shares, saves, link clicks,
+  follows, watch time/completion and App Store signals are Not available, not zero.
+- The comments request failed with OAuth error 10 (missing `pages_read_user_content` / Page Public
+  Content Access); comments/messages remain unknown and no reply was sent. The local policy blocks
+  `social_publish`, has `writes_enabled=false` and a zero Facebook routine budget.
+- Selected `bq14-06`, “A useful recommendation includes one honest reservation,” as an evergreen
+  replacement draft. Its original 1080×1920 card is legible on a phone and contains no visible
+  third-party asset, extract or watermark; no exact same topic/hook appears in the last returned
+  30-day feed. Native account/audience/AI-label/boost/location/tag/cross-post controls could not be
+  verified, so it was not scheduled and is not counted in the live queue.
+
+**TikTok**
+
+- Account `@bookquotes.app` is active and analytics access is reported, but `analytics_last_synced_at`
+  is null; newest returned published item is 12 September. Controlled ID `7667570006032387350` is
+  absent. A failed-post row from 12 September (`6aa4f018662ee2d345bceb39`) was surfaced without a
+  failure reason; it is a historical failure, not evidence of the cause, and was not retried. No
+  current 24-hour/72-hour/seven-day checkpoint or per-1,000 comparison is valid. Token expiry is
+  17:44:08.353 UTC today; local policy blocks reconnection.
+- Preparation remains below three viable items: `cr-03`/`cr-04` need illustrated cuts,
+  `cr-05`–`cr-07` are already published and TK-012 remains unrendered/unscored with native checks
+  pending.
+
+**Research, learning and decisions**
+
+- Official UK Creative Center detail is login-gated. Eighteen recent public post summaries across
+  three account sizes were reviewed through independent aggregators; the sample is selection-biased
+  and metadata/caption-based, not native analytics or full-video testing. Reader-need framing
+  reinforces existing BQ-01 but does not support an outcome claim or confidence increase. The
+  official Dec 2–3 shoppable/giveaway activity is excluded from automatic content.
+- Repeat: reader-fit framing, original execution and explicit rights boundaries. Modify only when
+  account analytics or a more representative creator sample supports it. Pause platform writes,
+  TikTok mutations and all result labels/cadence changes under the policy and controlled-post hold.
+  Keep 60/20/15/5 publishing and the 70/20/10 preparation proposal. No confidence or metric status
+  changed; no sensitive community item is known because comment/message text was inaccessible.
 
 ### Daily audit — 1 December 2026, 08:59 Europe/London
 

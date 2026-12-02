@@ -1,9 +1,30 @@
 # BookQuotes Community Push: Publishing Status
 
-Updated: 1 December 2026, 08:59 Europe/London
+Updated: 2 December 2026, 09:00 Europe/London
 
 ## Current operating loop
 
+- **2 December, 09:00; live access check:** Meta confirms active BookQuotes Page
+  `1246405755221229`. Latest returned post `122122305279415831` is Published once at 12:30 on 11
+  November; its URL and a null-metrics audit are recorded in `GrowthEvidence.json`. Planner/
+  Content Library and insights are unavailable. Direct `scheduled_posts` read is empty, confirming
+  a zero queue and the under-three-days alert. An original fallback card, `bq14-06`, passed visual
+  and 30-day exact-hook checks as a draft candidate for 18:45; native visibility/AI-label/location/
+  tag/boost/cross-post preflight is unavailable. The local policy blocks `social_publish`, disables
+  writes and sets the routine Facebook budget to zero, so it was not scheduled.
+- Meta comments retrieval failed with OAuth error 10 (missing `pages_read_user_content` / Page
+  Public Content Access); comments/messages remain unknown. TikTok API returns counts but no
+  comment text and no Inbox/Studio surface is connected. No reply was sent.
+- TikTok `@bookquotes.app` is active, analytics access is reported, sync time remains null and the
+  newest returned post is 12 September. Controlled ID `7667570006032387350` remains absent. A
+  historical failed-post row dated 12 September (`6aa4f018662ee2d345bceb39`) has no exposed failure
+  reason and was not retried. Token expiry is 17:44:08.353 UTC today; local policy blocks account
+  reconnection. Prep queue is below three viable items (`cr-03`/`cr-04` need cuts, `cr-05`–`cr-07`
+  are published, TK-012 is unrendered/unscored with native checks pending).
+- Research used the official login-gated Creative Center plus 18 third-party public post summaries
+  across three account sizes. This qualitative, selection-biased sample does not justify a format,
+  cadence or confidence change. The 60/20/15/5 publishing mix and 70/20/10 preparation portfolio
+  remain unchanged; both queue warnings are active.
 - **1 December, 08:59; live access check:** Meta identity confirms BookQuotes Page
   `1246405755221229`. The latest returned published row remains `122122305279415831` from 11
   November at 12:30; no published row was returned for 24 November–1 December. Read-only

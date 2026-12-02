@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-09T05:43:04+00:00",
+  "updated_at": "2026-12-02T09:00:25.540Z",
   "attribution": {
     "canonical_website_origin": "https://bookquotes.uk",
     "canonical_app_store_url": "https://apps.apple.com/app/id6758091579",
@@ -112,6 +112,61 @@
     }
   ],
   "social_observations": [
+    {
+      "observation_id": "fb-2026-12-02-live-audit-11-11",
+      "platform": "facebook",
+      "identity": "BookQuotes",
+      "content_id": "122122305279415831",
+      "title": "Pair two books that disagree—not two that merely look alike",
+      "format": "photo",
+      "published_at": "2026-11-11T12:30:00+00:00",
+      "observed_at": "2026-12-02T09:00:25.540Z",
+      "checkpoint": "audit",
+      "status": "published",
+      "experiment_id": null,
+      "treatment": null,
+      "rights_basis": "Previously approved original BookQuotes typography card bq14-08; no third-party quotation, image or product claim.",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "viewers": null,
+        "interactions": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "link_clicks": null,
+        "follows": null
+      },
+      "metrics_unavailable_reason": "Read-only Page /posts confirms publication and returns the permalink, but no post-level insights are exposed in this run; Meta Content Library is unavailable. Preserve all metrics as Not available, not zero.",
+      "notes": "Published once at https://www.facebook.com/photo.php?fbid=122122305279415831&set=a.122097943803415831&type=3. No newer published row was returned; the direct scheduled_posts read returned an empty queue."
+    },
+    {
+      "observation_id": "fb-2026-12-02-draft-bq14-06",
+      "platform": "facebook",
+      "identity": "BookQuotes",
+      "content_id": null,
+      "title": "A useful recommendation includes one honest reservation",
+      "format": "typography_card",
+      "published_at": "2026-12-02T18:45:00+00:00",
+      "observed_at": "2026-12-02T09:00:25.540Z",
+      "checkpoint": "preflight",
+      "status": "draft",
+      "experiment_id": null,
+      "treatment": null,
+      "rights_basis": "Approved bq14-06 original BookQuotes editorial card; no third-party artwork, extract or claim.",
+      "metrics": {
+        "views": null,
+        "reach": null,
+        "viewers": null,
+        "interactions": null,
+        "comments": null,
+        "shares": null,
+        "saves": null,
+        "link_clicks": null,
+        "follows": null
+      },
+      "notes": "Selected as an evergreen replacement candidate for 18:45 Europe/London. The 1080x1920 original card was visually checked and is phone-legible; no exact topic/hook duplicate appears in the latest returned 30-day Page feed. Native Page/Public/AI-label/location/tag/boost/cross-post preflight is unavailable and local policy blocks social_publish, so this remains an unscheduled draft and is not part of the live queue."
+    },
     {
       "observation_id": "fb-2026-10-11-10-oct-audit",
       "platform": "facebook",

@@ -1,6 +1,6 @@
 # BookQuotes TikTok Style Catalogue
 
-Updated: 2 October 2026
+Updated: 2 December 2026
 
 ## Purpose
 
@@ -34,6 +34,14 @@ distinctive execution.
 4. Final selection rule or genuine question.
 
 **Avoid:** broad genre lists, identical praise and crowded cover collages.
+
+**Evidence note — 2 December 2026:** A limited review of 18 recent public post summaries across
+approximately 4.9K-, 12.4K- and 253K-follower profiles surfaced reader/use-condition framing
+alongside broad recommendation lists. This is third-party, selection-biased caption/on-screen-text
+evidence, not native performance proof. Keep the opening condition specific, make the selection
+rule useful, and include a truthful qualification; do not copy creator wording, audio, edit,
+artwork, identity or promotional execution. This reinforces BQ-01 rather than establishing a new
+style or performance claim.
 
 ### BQ-02: Handwritten Reading Map
 

@@ -1,6 +1,46 @@
 # BookQuotes Automated Social Publishing Runbook
 
-Updated: 1 December 2026, 08:59 Europe/London
+Updated: 2 December 2026, 09:00 Europe/London
+
+## Current Operational Note — 2 December 2026, 09:00 Europe/London
+
+Read-only Meta identity confirms the active BookQuotes Page (`1246405755221229`) and the Page
+posts feed confirms the latest returned post, `122122305279415831`, as Published once at 12:30
+Europe/London on 11 November. Its [public permalink](https://www.facebook.com/photo.php?fbid=122122305279415831&set=a.122097943803415831&type=3)
+is available. Post insights and Meta Planner/Content Library are not exposed in this run; metrics
+are Not available, not zero. A read-only GET to `scheduled_posts` returned zero rows, so the live
+Facebook queue is empty and below three days.
+
+An evergreen fallback was selected from approved bank item `bq14-06`, “A useful recommendation
+includes one honest reservation.” Its original BookQuotes card was visually inspected at
+1080×1920: text is legible at phone size and no third-party artwork, extract or watermark is
+visible. The recent returned feed contains no exact topic/hook match in the 30-day window. It is a
+draft candidate only, intended for 18:45 Europe/London, not a scheduled item: Planner/Content
+Library and the native Public, AI-label, location, tag, boost and cross-post controls could not be
+reconciled.
+
+The current external runtime policy has `writes_enabled=false`, blocks `social_publish`, and gives
+Facebook routine publishing a zero write budget. No schedule, replacement publish, retry, reply,
+reconnect or credential change was attempted. A read-only Page comments request failed with Meta
+OAuth error 10 because `pages_read_user_content` or Page Public Content Access is missing; current
+comments/messages are unknown, not absent.
+
+TikTok `@bookquotes.app` is active with analytics access, but `analytics_last_synced_at` is null and
+the latest returned post remains dated 12 September. The controlled ID `7667570006032387350` is
+absent from returned analytics. A separate failed-post row surfaced for 12 September
+(`6aa4f018662ee2d345bceb39`); its failure reason is not exposed and no retry occurred under the
+active TikTok/policy holds. The token is reported to expire at `2026-12-02T17:44:08.353Z`; local
+`account_connection` policy blocks reconnection. The preparation queue remains below three viable
+items: `cr-03`/`cr-04` need illustrated cuts, `cr-05`–`cr-07` are already published, and TK-012 is
+unrendered/unscored with phone-size and native 30-day duplicate checks pending.
+
+Official [UK Creative Center Trends](https://ads.tiktok.com/creative/creativeCenter/trends?deviceType=pc&locale=en&region=GB)
+opens to a login shell; official [Trends help](https://ads.tiktok.com/resources/help/article/how-to-use-trends?lang=en-GB)
+says detailed trends, related videos and regional/audience insights require login. A bounded
+qualitative sample of 18 public post summaries across three account sizes was reviewed via
+independent public-profile aggregators, but it is selection-biased metadata/caption evidence, not
+native analytics or full-video evaluation. See `TikTokResearchLog.md`; no performance verdict or
+confidence change follows from it.
 
 ## Current Operational Note — 1 December 2026, 08:59 Europe/London
 

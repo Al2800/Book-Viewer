@@ -1,21 +1,23 @@
 # BookQuotes Growth Scorecard
 
-Generated from structured evidence updated <code>2026-11-09T05:43:04+00:00</code>.
+Generated from structured evidence updated <code>2026-12-02T09:00:25.540Z</code>.
 
 ## Current signal
 
-- Reporting window: <code>2026-11-02T05:43:04+00:00</code> to <code>2026-11-09T05:43:04+00:00</code>
-- Published Facebook items represented: 7
-- Visible views: 0
-- Visible reach: Not available (0/7 rows reported)
-- Meaningful interactions: 0
-- Link clicks: Not available (0/7 rows reported)
+- Reporting window: <code>2026-11-25T09:00:25.540000+00:00</code> to <code>2026-12-02T09:00:25.540000+00:00</code>
+- Published Facebook items represented: 0
+- Visible views: Not available (0/0 rows reported)
+- Visible reach: Not available (0/0 rows reported)
+- Meaningful interactions: Not available (0/0 rows reported)
+- Link clicks: Not available (0/0 rows reported)
 - Interpretation: no creative or timing winner is established. Missing metrics remain unavailable, not zero; continue controlled instrumentation.
 
 ## Latest social observations
 
 | Date | Status | Platform | Content | Format | Checkpoint | Views | Reach | Saves/1k reach | Comments/1k reach | Decision |
 | --- | --- | --- | --- | --- | --- | ---: | ---: | ---: | ---: | --- |
+| 2026-12-02 | draft | facebook | A useful recommendation includes one honest reservation | typography&#95;card | preflight | Not available | Not available | Not available | Not available | Awaiting publication/read-back |
+| 2026-11-11 | published | facebook | Pair two books that disagree—not two that merely look alike | photo | audit | Not available | Not available | Not available | Not available | Analytics unavailable |
 | 2026-11-11 | scheduled | facebook | Pair two books that disagree—not two that merely look alike | photo | preflight | Not available | Not available | Not available | Not available | Awaiting publication/read-back |
 | 2026-11-10 | scheduled | facebook | Print, audio and digital reading formats | text | preflight | Not available | Not available | Not available | Not available | Awaiting publication/read-back |
 | 2026-11-09 | scheduled | facebook | One idea can belong to more than one shelf | photo | preflight | Not available | Not available | Not available | Not available | Awaiting publication/read-back |
@@ -220,8 +222,8 @@ A practical next-day highlight review ritual will produce more saves and meaning
 - Primary weekly metric: <code>first&#95;time&#95;downloads</code>
 - Secondary weekly metrics: <code>qualified&#95;website&#95;sessions, app&#95;store&#95;product&#95;page&#95;views, downloads, activations, sales, proceeds</code>
 - Activation: The reader adds a first book and saves or confirms a first extracted quote in the live BookQuotes app.
-- Durable published items: 7
-- Channel-only items: 7
+- Durable published items: 0
+- Channel-only items: 0
 - Website campaign-linked items: 0
 - App Store campaign-linked items: 0
 - Attribution quality: `none` for downstream App Store outcomes until an Apple campaign link or another authoritative install attribution path is read-tested.

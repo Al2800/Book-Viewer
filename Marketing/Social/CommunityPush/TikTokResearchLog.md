@@ -1,6 +1,6 @@
 # BookQuotes TikTok Research And Learning Log
 
-Updated: 1 December 2026, 08:59 Europe/London
+Updated: 2 December 2026, 09:00 Europe/London
 
 ## Purpose
 
@@ -63,6 +63,52 @@ with a dated note rather than rewriting history.
 - Requires user approval:
 
 ## Entries
+
+### 2026-12-02, 09:00 Europe/London
+
+**Account and publishing**
+
+- `@bookquotes.app` is active with analytics access, but the last-sync timestamp is null and the
+  newest returned published post is 12 September. Controlled ID `7667570006032387350` is absent.
+  The API also returns failed item `6aa4f018662ee2d345bceb39` dated 12 September; the failure
+  reason is not exposed. Do not retry, infer the cause, or count this historical item as current
+  queue content. Token expiry is reported at `2026-12-02T17:44:08.353Z`; local policy blocks
+  reconnect. No upload, schedule, edit, delete, publish or reply occurred.
+- Prep queue remains below three viable items: `cr-03`/`cr-04` need illustrated cuts; `cr-05`–
+  `cr-07` are published; TK-012 is unrendered/unscored and needs phone-size plus native 30-day
+  duplicate checks.
+
+**External signals**
+
+| Signal | Source/link | Evidence | BookQuotes relevance | Shelf life | Proposed response |
+| --- | --- | --- | --- | --- | --- |
+| UK Creative Center | [Official UK Trends](https://ads.tiktok.com/creative/creativeCenter/trends?deviceType=pc&locale=en&region=GB); [official help](https://ads.tiktok.com/resources/help/article/how-to-use-trends?lang=en-GB) | Direct page is a login shell. Official help requires login to inspect trendlines, related videos and regional/audience insights. Indexed UK tags surfaced unrelated games/entertainment. | No current official reading-specific trend can be substantiated. | Current access limitation | Do not infer a trend or imitate unrelated tags. |
+| UK BookTok topic snapshot | [Third-party UK page](https://gettktrends.com/tiktok-trends/uk/booktok) | Updated 2 Dec; claims a 20-video sample and says #BookTok/#TBR/#BookRecommendations recur, but only a subset of cards is visible and some are off-topic. Treat its evening/time-of-week summaries as exploratory only. | A weak topic-level cue; not primary evidence or a basis to change posting time. | Short, sample-dependent | Keep existing 19:30 plan; no timing change. |
+| Creator post sample, 18 summaries | [@sophieb_reads](https://ttanon.com/@sophieb_reads) (~4.9K followers, page refreshed 29 Nov); [@wrenwildsbooks](https://ttanon.com/@wrenwildsbooks) (~12.4K, 28 Nov); [@.minareads](https://ttanon.com/@.minareads) (~253K on surfaced post); [TTAnon books discovery](https://ttanon.com/discover/books) | Six recent post summaries per profile were reviewed across three sizes, dated mostly 17–28 Nov. The sample spans festive TBR/review/special-edition content, repeatable emotional/book-recommendation lists, and serialized romance micro-scenes. Independent aggregators provide captions, selected on-screen text and some metrics, not full native viewing; Mina metric snapshots conflict between services. | Qualitative creative grammar only. Reader-need/use-condition framing recurs and maps to existing BQ-01; commercial, genre-fandom and serialized fiction executions do not transfer directly. | Snapshot of 17–28 Nov | Keep a specific reader need, a clear selection rule and an honest caveat; no new format, timing or performance claim. Do not copy wording, audio, edit, artwork, identity, plot excerpts or branded/publisher execution. |
+| National Year of Reading and festive campaign | [TikTok Newsroom, 30 Nov](https://newsroom.tiktok.com/tiktok-launches-new-booktok-prompt-ahead-of-national-year-of-reading-finale?lang=en-GB) | Official article describes a screen-time reading nudge and shoppable/giveaway lives on 2–3 Dec. | Calendar context only; no direct performance signal. | Event window | Do not participate in giveaways, shoppable lives or commercial activity. No post brief advanced. |
+
+**Creator-pattern observations**
+
+- The 18-post sample was metadata/caption-based, selected by third-party page availability and recent posts, not a random or representative set. It leaned toward romance/fantasy, festive TBRs, special editions and recommendation lists; it did not adequately represent biography, history, annotation or reading habits. No causal engagement or format inference is justified.
+- Transfer only the abstract move of naming a reader use-condition before a recommendation; BQ-01 already defines this. Exclude repeated audio, creator voice, exact copy, edit grammar, product placement, gifted/paid publisher execution, giveaways, substantial excerpts and distinctive visual identity.
+- Style catalogue: BQ-01 evidence note added. No new named style.
+
+**Audience language**
+
+- Meta comment retrieval is permission-blocked; TikTok API exposes counts but not comment text; no native Inbox/Studio surface is available. Current reader comments, messages, searches and audience wording are unknown. No replies were sent.
+
+**Evidence and rights**
+
+- No book claim or specific recommendation was made, so no TikTok evidence-ledger entry was required. Rights checks for new assets were not performed; nothing advanced into the production queue.
+
+**Performance and learning**
+
+- 24-hour, 72-hour and seven-day checkpoints: Not available. Controlled ID is absent from stale analytics; no per-1,000 measures, rolling comparison, result-label change or confidence update.
+- Repeat: specific reader-need framing and original BookQuotes execution. Modify: attempt representative research when native/authoritative access is available. Pause: timing/format conclusions, commercial/giveaway activity and TikTok mutations.
+
+**Queue**
+
+- Approved/in-production viable items: fewer than three. Keep `cr-03`/`cr-04` and TK-012 blocked; `cr-05`–`cr-07` are already published. Do not manufacture filler.
 
 ### 2026-12-01, 08:59 Europe/London
 

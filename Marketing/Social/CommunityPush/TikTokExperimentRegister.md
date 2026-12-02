@@ -1,6 +1,6 @@
 # BookQuotes TikTok Experiment Register
 
-Updated: 1 December 2026, 08:59 Europe/London
+Updated: 2 December 2026, 09:00 Europe/London
 
 ## Method
 
@@ -39,6 +39,18 @@ Result labels:
 | TK-010 | A search-led native-photo post with an exact reader question will create more attributable discovery than a caption-led animated Reel. | Discovery | BQ-01 / BQ-07 | Opening phrased as a search question | Search views or profile visits/1,000 | Saves/1,000 views | Low prior | Pending | Run DR-01 and DR-03 after Account check is clear. |
 | TK-011 | Genuine owner participation in relevant BookTok conversations will produce more profile discovery than publishing alone. | Community | BQ-05 | Relevant, substantive participation | Profile visits/1,000 | Follows/1,000 views | Low prior | Pending | Run a five-day owner-led participation period; do not automate engagement. |
 | TK-012 | For a chart-visible thriller, a spoiler-free reader-fit opening with one verified premise detail and one caveat will earn more saves than a rank-led opening. | Recommendation | BQ-07 | Reader-fit question vs rank-led opening; hold title, premise, caveat and treatment constant | Saves/1,000 views | Meaningful comments/1,000 views | Low prior | Pending | Draft only: EV-010/EV-011 verified. Finish the asset, run the 30-day duplicate check and score at least 75 before it can enter production or scheduling. |
+
+### Daily access audit — 2 December 2026, 09:00 Europe/London
+
+No experiment checkpoint is added. TikTok `@bookquotes.app` is active, but analytics sync time is
+null and the latest returned post is dated 12 September; controlled ID `7667570006032387350` is
+absent. A separate failed-post row dated 12 September (`6aa4f018662ee2d345bceb39`) has no
+reported cause and was not retried. No 24-hour, 72-hour or seven-day result can be attributed; do
+not substitute zero, calculate per-1,000 values, compare a rolling median, change result labels or
+raise confidence. Token expiry is `2026-12-02T17:44:08.353Z`, but local policy blocks reconnect.
+The 18-post public-profile summary sample is qualitative and selection-biased; it does not support
+a causal test or confidence change. Preparation remains below three viable items; no item was
+promoted.
 
 ### Daily access audit — 1 December 2026, 08:59 Europe/London
 
